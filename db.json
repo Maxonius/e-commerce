@@ -1,0 +1,17 @@
+{
+	"goods": [
+		{
+			"id": 1,
+			"title": "Beach crochet lace",
+			"price": 39.99,
+			"slug": "beach-crochet-lace",
+			"image": "/lace.jpg"
+		},{
+			"id": 2,
+			"title": "Casual Jeans & Shoes",
+			"price": 178.99,
+			"slug": "casual-jeans-and-shoes",
+			"image": "/jeans.jpg"
+		}
+	]
+}

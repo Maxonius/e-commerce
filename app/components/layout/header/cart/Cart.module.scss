@@ -1,0 +1,40 @@
+.wrapper-cart{
+    .heading{
+        @apply flex items-center;
+        .badge{
+            @apply flex h-5 w-5 items-center justify-center bg-red text-white text-sm rounded-full mr-2 p-1;
+        }
+        .text{
+            @apply tracking-widest;
+        }
+    }
+
+}
+
+.cart{
+    .item{
+        @apply mb-4 flex items-center gap-4 border-b border-b-light-gray pb-6 pt-4;
+    }
+
+    .name{
+        @apply tracking-wider font-semibold;
+    }
+
+    .price{
+        @apply text-sm mt-1 text-gray;
+    }
+
+    .variation{
+        @apply text-sm mt-1 text-gray capitalize;
+    }
+}
+
+.footer{
+    >div:first-child{
+        @apply text-sm text-gray ;
+    }
+
+    >div:last-child{
+        @apply text-xl font-semibold;
+    }
+}

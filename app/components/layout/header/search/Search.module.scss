@@ -1,0 +1,12 @@
+.search{
+    @apply relative w-1/3;
+
+    >div{
+        @apply relative;
+    }
+
+    &::before{
+        content: '';
+        @apply bg-light-blue rounded-full absolute -left-[10%] -top-[300%] w-[120%] pt-[120%];
+    }
+}
